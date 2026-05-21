@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical" android:background="#FFFFFF" android:layout_marginBottom="8dp">
+    <!--  Time  -->
+    <LinearLayout android:layout_width="70dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+        <TextView android:id="@+id/tvMedTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10:00 AM" android:textSize="12sp" android:textStyle="bold" android:textColor="#1A1A2E"/>
+        <TextView android:id="@+id/tvMedStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Next" android:textSize="11sp" android:textColor="#888888"/>
+    </LinearLayout>
+    <!--  Name  -->
+    <TextView android:id="@+id/tvMedName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Medication Name" android:textSize="14sp" android:textColor="#333333" android:layout_marginStart="12dp"/>
+    <!--  Take Button  -->
+    <Button android:id="@+id/btnTake" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Take" android:textSize="12sp" android:textColor="#FFFFFF" android:paddingStart="12dp" android:paddingEnd="12dp" android:visibility="gone"/>
+    <TextView
+        android:id="@+id/tvMedNote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1 capsule · After meal"
+        android:textSize="12sp"
+        android:textColor="#888888"
+        android:layout_marginTop="2dp"/>
+</LinearLayout>
